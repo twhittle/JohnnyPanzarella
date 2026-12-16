@@ -113,7 +113,7 @@ export const Contact = () => {
                 <p className="text-muted-foreground">
                   Professional home studio
                   <br />
-                  Source-Connect & ISDN available
+                  Source-Connect
                 </p>
               </div>
             </div>

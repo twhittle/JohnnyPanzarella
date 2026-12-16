@@ -69,7 +69,7 @@ const VideoCard = ({ video }: { video: typeof videoItems[0] }) => {
         ) : (
           <>
             <img
-              src={`https://img.youtube.com/vi/${video.youtubeId}/maxresdefault.jpg`}
+              src={`/thumbs/${video.youtubeId}.jpg`}
               alt={video.title}
               className="w-full h-full object-cover"
               onError={(e) => {
